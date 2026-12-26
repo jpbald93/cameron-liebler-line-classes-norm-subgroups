@@ -1,0 +1,680 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/3EgirVHaMHTHA8qQw2HWrJnzigQ</id>
+  <title>arXiv Query: search_query=all:"Cameron-Liebler"&amp;id_list=&amp;start=0&amp;max_results=100</title>
+  <updated>2026-12-23T22:00:59Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Cameron-Liebler%22&amp;start=0&amp;max_results=100&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+  <opensearch:totalResults>33</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2608.11993v1</id>
+    <title>Contextuality in the $n$-qubit Pauli group</title>
+    <updated>2026-08-12T12:29:56Z</updated>
+    <link href="https://arxiv.org/abs/2608.11993v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.11993v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The $n$-qubit Pauli group is an essential ingredient to most quantum applications, from computing and error correction to benchmarking and simulation. Despite comprising merely a discrete set of operators, it exhibits many quintessential features of quantum theory, including contextuality, which has been identified as a key resource to quantum advantage in a variety of different flavours. Here, we extend this analysis, introducing the notion of a `noncontextual property' whose nonexistence proves the Kochen-Specker theorem, similarly to and generalising common arguments based on the nonexistence of valuations. We relate this notion formally to the existence of Boolean-valued frame functions, and characterise all such frame functions in the case of the $n$-qubit Pauli group.
+  For two qubits, we show that the Pauli group admits noncontextual properties, despite admitting no valuations. We then establish this as the only nontrivial such case with $n\geq 2$, by proving that any Boolean-valued frame function on stabiliser states is constant for more than two qubits. We also perform a similar analysis for the symplectic theory underlying the $n$-qubit Pauli group, for which nonconstant Boolean-valued frame functions exist for all $n$, yet only in restricted form. By comparison, this shows that contextuality in the $n$-qubit Pauli group is not only a consequence of the projective nature of the Pauli group as a representation of its underlying symplectic vector space, but of the geometry of symplectic polar spaces itself. In geometric terms, our result determines all Cameron-Liebler sets of maximal totally isotropic flats in the binary affine-symplectic space.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-12T12:29:56Z</published>
+    <arxiv:comment>4+19 pages, 1 figure, 2 tables; comments welcome</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Markus Frembs</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.08260v1</id>
+    <title>Cameron-Liebler sets of generators in the Klein quadric $Q^+(5,q)$</title>
+    <updated>2025-03-11T10:24:51Z</updated>
+    <link href="https://arxiv.org/abs/2503.08260v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.08260v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate Cameron-Liebler sets of planes in the Klein quadric $Q^+(5,q)$ in PG$(5,q)$. We prove that there are many examples of such Cameron-Liebler sets of planes in the Klein quadric. More specifically, we provide an incomplete list of examples of such Cameron-Liebler sets of planes. By doing so, we also provide some characteristic results regarding these sets in connection with the Klein quadric. These results contribute to an open conjecture posed in [21].</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-11T10:24:51Z</published>
+    <arxiv:comment>arXiv admin note: text overlap with arXiv:2310.14739</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.16288v2</id>
+    <title>A Survey of Cameron-Liebler Sets and Low Degree Boolean Functions in Grassmann Graphs</title>
+    <updated>2025-06-04T09:04:18Z</updated>
+    <link href="https://arxiv.org/abs/2411.16288v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.16288v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We survey results for Cameron-Liebler sets and low degree Boolean functions for Hamming graphs, Johnson graphs and Grassmann graphs from the point of view of association schemes. This survey covers selected results in finite geometry, Boolean function analysis, design theory, coding theory, and cryptography.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-25T11:12:35Z</published>
+    <arxiv:comment>26 pages (20 text, 6 references); accepted by the conference volume of Sum(m)it280</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.07572v2</id>
+    <title>The degree of functions in the Johnson and q-Johnson schemes</title>
+    <updated>2025-10-01T12:52:18Z</updated>
+    <link href="https://arxiv.org/abs/2405.07572v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.07572v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 1982, Cameron and Liebler investigated certain "special sets of lines" in PG(3,q), and gave several equivalent characterizations. Due to their interesting geometric and algebraic properties, these "Cameron-Liebler line classes" got much attention. Several generalizations and variants have been considered in the literature, the main directions being a variation of the dimensions of the involved spaces, and studying the analogous situation in the subset lattice. An important tool is the interpretation of the objects as Boolean functions in the "Johnson" and "q-Johnson schemes".
+  In this article, we develop a unified theory covering all these variations. Generalized versions of algebraic and geometric properties will be investigated, having a parallel in the notion of "designs" and "antidesigns" in association schemes, which is connected to Delsarte's concept of "design-orthogonality". This leads to a natural definition of the "degree" and the "weights" of functions in the ambient scheme, refining the existing definitions. We will study the effect of dualization and of elementary modifications of the ambient space on the degree and the weights. Moreover, a divisibility property of the sizes of Boolean functions of degree t will be proven.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-13T09:20:11Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Journal of Combinatorial Theory, Series A 212 (2025), Paper No. 105979, 34 pp</arxiv:journal_ref>
+    <author>
+      <name>Michael Kiermaier</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <author>
+      <name>Alfred Wassermann</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcta.2024.105979</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcta.2024.105979" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2403.00519v1</id>
+    <title>On two non-existence results for Cameron-Liebler $k$-sets in $\mathrm{PG}(n,q)$</title>
+    <updated>2024-03-01T13:30:29Z</updated>
+    <link href="https://arxiv.org/abs/2403.00519v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2403.00519v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper focuses on non-existence results for Cameron-Liebler $k$-sets. A Cameron-Liebler $k$-set is a collection of $k$-spaces in $\mathrm{PG}(n,q)$ or $\mathrm{AG}(n,q)$ admitting a certain parameter $x$, which is dependent on the size of this collection. One of the main research questions remains the (non-)existence of Cameron-Liebler $k$-sets with parameter $x$. This paper improves two non-existence results. First we show that the parameter of a non-trivial Cameron-Liebler $k$-set in $\mathrm{PG}(n,q)$ should be larger than $q^{n-\frac{5k}{2}-1}$, which is an improvement of an earlier known lower bound. Secondly, we prove a modular equality on the parameter $x$ of Cameron-Liebler $k$-sets in $\mathrm{PG}(n,q)$ with $x&lt;\frac{q^{n-k}-1}{q^{k+1}-1}$, $n\geq 2k+1$, $n-k+1\geq 7$ and $n-k$ even. In the affine case we show a similar result for $n-k+1\geq 3$ and $n-k$ even. This is a generalization of earlier known modular equalities in the projective and affine case.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-03-01T13:30:29Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.03975v3</id>
+    <title>The classification of Boolean degree $1$ functions in high-dimensional finite vector spaces</title>
+    <updated>2024-05-26T05:40:33Z</updated>
+    <link href="https://arxiv.org/abs/2312.03975v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.03975v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We classify the Boolean degree $1$ functions of $k$-spaces in a vector space of dimension $n$ (also known as Cameron-Liebler classes) over the field with $q$ elements for $n \geq n_0(k, q)$. This also implies that two-intersecting sets with respect to $k$-spaces do not exist for $n \geq n_0(k, q)$. Our main ingredient is the Ramsey theory for geometric lattices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-07T01:20:39Z</published>
+    <arxiv:comment>12 pages; version accepted by the AMS Proceedings</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.02397v2</id>
+    <title>Regular sets of lines in rank 3 polar spaces</title>
+    <updated>2024-06-14T11:37:27Z</updated>
+    <link href="https://arxiv.org/abs/2312.02397v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.02397v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>There are 6 families of finite polar spaces of rank $3$.
+  The set of lines in a rank $3$ polar space form a rank $5$ association scheme.
+  We determine the regular sets of minimal size in several of these polar spaces, and describe some examples.
+  We also give a new family of Cameron--Liebler sets of generators in the polar spaces $O^+(10,q)$ when $q = 3^h$ using a regular set of lines in $O(7,q)$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-04T23:33:19Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.14739v1</id>
+    <title>Regular ovoids and Cameron-Liebler sets of generators in polar spaces</title>
+    <updated>2023-10-23T09:19:26Z</updated>
+    <link href="https://arxiv.org/abs/2310.14739v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.14739v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cameron-Liebler sets of generators in polar spaces were introduced a few years ago as natural generalisations of the Cameron-Liebler sets of subspaces in projective spaces. In this article we present the first two constructions of non-trivial Cameron-Liebler sets of generators in polar spaces. Also regular m-ovoids of k-spaces are introduced as a generalization of m-ovoids of polar spaces. They are used in one of the aforementioned constructions of Cameron-Liebler sets.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-23T09:19:26Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Maarten De Boeck</name>
+    </author>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2308.08254v1</id>
+    <title>Cameron-Liebler sets in permutation groups</title>
+    <updated>2023-08-16T09:47:04Z</updated>
+    <link href="https://arxiv.org/abs/2308.08254v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2308.08254v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Consider a group $G$ acting on a set $Ω$, the vector $v_{a,b}$ is a vector with the entries indexed by the elements of $G$, and the $g$-entry is 1 if $g$ maps $a$ to $b$, and zero otherwise. A $(G,Ω)$-Cameron-Liebler set is a subset of $G$, whose indicator function is a linear combination of elements in $\{v_{a, b}\ :\ a, b \in Ω\}$. We investigate Cameron-Liebler sets in permutation groups, with a focus on constructions of Cameron-Liebler sets for 2-transitive groups.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-08-16T09:47:04Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Karen Meagher</name>
+    </author>
+    <author>
+      <name>Venkata Raghu Tej Pantangi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2212.07106v2</id>
+    <title>Cameron-Liebler sets for maximal totally isotropic flats in classical affine spaces</title>
+    <updated>2024-02-20T08:07:38Z</updated>
+    <link href="https://arxiv.org/abs/2212.07106v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2212.07106v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $ACG(2ν,\mathbb{F}_q)$ be the $2ν$-dimensional classical affine space with parameter $e$ over a $q$-element finite field $\mathbb{F}_q$, and ${\cal O}_ν$ be the set of all maximal totally isotropic flats in $ACG(2ν,\mathbb{F}_q)$. In this paper, we discuss Cameron-Liebler sets in ${\cal O}_ν$, obtain several equivalent definitions and present some classification results.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-14T08:54:01Z</published>
+    <arxiv:comment>25 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jun Guo</name>
+    </author>
+    <author>
+      <name>Lingyu Wan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2202.03940v3</id>
+    <title>Degree 2 Boolean Functions on Grassmann Graphs</title>
+    <updated>2022-11-11T18:30:49Z</updated>
+    <link href="https://arxiv.org/abs/2202.03940v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2202.03940v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the existence of Boolean degree $d$ functions on the Grassmann graph of $k$-spaces in the vector space $\mathbb{F}_q^n$. For $d=1$ several non-existence and classification results are known, and no non-trivial examples are known for $n \geq 5$. This paper focusses on providing a list of examples on the case $d=2$ in general dimension and in particular for $(n, k)=(6,3)$ and $(n,k) = (8, 4)$.
+  We also discuss connections to the analysis of Boolean functions, regular sets/equitable bipartitions/perfect 2-colorings in graphs, $q$-analogs of designs, and permutation groups. In particular, this represents a natural generalization of Cameron-Liebler line classes.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-02-08T15:41:52Z</published>
+    <arxiv:comment>21 pages; 1 figure; accepted in the Electronic Journal of Combinatorics</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.09330v1</id>
+    <title>A modular equality for Cameron-Liebler line classes in projective and affine spaces of odd dimension</title>
+    <updated>2021-10-18T13:56:18Z</updated>
+    <link href="https://arxiv.org/abs/2110.09330v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.09330v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article we study Cameron-Liebler line classes in PG$(n,q)$ and AG$(n,q)$, objects also known as boolean degree one functions. A Cameron-Liebler line class $\mathcal{L}$ is known to have a parameter $x$ that depends on the size of $\mathcal{L}$. One of the main questions on Cameron-Liebler line classes is the (non)-existence of these sets for certain parameters $x$. In particularly it is proven in [12] for $n=3$, that the parameter $x$ should satisfy a modular equality. This equality excludes about half of the possible parameters. We generalize this result to a modular equality for Cameron-Liebler line classes in PG$(n,q)$, and AG$(n,q)$ respectively. Since it is known that a Cameron-Liebler line class in AG$(n,q)$ is also a Cameron-Liebler line class in its projective closure, we end this paper with proving that the modular equality in AG$(n,q)$ is a stronger condition than the condition for the projective case.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-18T13:56:18Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Finite Fields and Their Applications, Volume 82, 102047 (2022)</arxiv:journal_ref>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <arxiv:doi>10.1016/j.ffa.2022.102047</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ffa.2022.102047" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2106.05684v2</id>
+    <title>Cameron-Liebler k-sets in subspaces and non-existence conditions</title>
+    <updated>2021-07-28T08:53:49Z</updated>
+    <link href="https://arxiv.org/abs/2106.05684v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2106.05684v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article we generalize the concepts that were used in the PhD thesis of Drudge to classify Cameron-Liebler line classes in PG$(n,q), n\geq 3$, to Cameron-Liebler sets of $k$-spaces in PG$(n,q)$ and AG$(n,q)$. In his PhD thesis, Drudge proved that every Cameron-Liebler line class in PG$(n,q)$ intersects every $3$-dimensional subspace in a Cameron-Liebler line class in that subspace. We are using the generalization of this result for sets of $k$-spaces in PG$(n,q)$ and AG$(n,q)$. Together with a basic counting argument this gives a very strong non-existence condition, $n\geq 3k+3$. This condition can also be improved for $k$-sets in AG$(n,q)$, with $n\geq 2k+2$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-06-10T11:59:51Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Designs, Codes and Cryptography, 2022</arxiv:journal_ref>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-021-00995-0</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-021-00995-0" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.16352v1</id>
+    <title>Cameron-Liebler line classes</title>
+    <updated>2020-06-29T20:17:26Z</updated>
+    <link href="https://arxiv.org/abs/2006.16352v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.16352v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>New examples of Cameron-Liebler line classes in $\mathrm{PG}(3,q)$ are given with parameter $\frac{1}{2}(q^2 -1)$. These examples have been constructed for many odd values of $q$ using a computer search, by forming a union of line orbits from a cyclic collineation group acting on the space. While there are many equivalent characterizations of these objects, perhaps the most significant is that a set of lines $\mathcal{L}$ in $\mathrm{PG}(3,q)$ is a Cameron-Liebler line class with parameter $x$ if and only if every spread $\mathcal{S}$ of the space shares precisely $x$ lines with $\mathcal{L}$. These objects are related to generalizations of symmetric tactical decompositions of $\mathrm{PG}(3,q)$, as well as to subgroups of $\mathrm{PΓL}(4,q)$ having equally many orbits on points and lines of $\mathrm{PG}(3,q)$. Furthermore, in some cases the line classes we construct are related to two-intersection sets in $\mathrm{AG}(2,q)$. Since there are very few known examples of these sets for $q$ odd, any new results in this direction are of particular interest.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-29T20:17:26Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Des. Codes Cryptogr. 68 (2013), 33-37</arxiv:journal_ref>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-011-9581-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-011-9581-2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.14206v1</id>
+    <title>Cameron-Liebler Line Classes with parameter $x=\frac{(q+1)^2}{3}$</title>
+    <updated>2020-06-25T06:56:22Z</updated>
+    <link href="https://arxiv.org/abs/2006.14206v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.14206v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cameron-Liebler line classes were introduced in \cite{CL}, and motivated by a question about orbits of collineation groups of $\PG(3,q)$. These line classes have appeared in different contexts under disguised names such as Boolean degree one functions, regular codes of covering radius one, and tight sets. In this paper we construct an infinite family of Cameron-Liebler line classes in $\PG(3,q)$ with new parameter $x=(q+1)^2/3$ for all prime powers $q$ congruent to 2 modulo 3. The examples obtained when $q$ is an odd power of two represent the first infinite family of Cameron-Liebler line classes in $\PG(3,q)$, $q$ even.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-25T06:56:22Z</published>
+    <arxiv:comment>22 pages, submitted</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Adv. Math. 385 (2021)</arxiv:journal_ref>
+    <author>
+      <name>Tao Feng</name>
+    </author>
+    <author>
+      <name>Koji Momihara</name>
+    </author>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+    <author>
+      <name>Qing Xiang</name>
+    </author>
+    <author>
+      <name>Hanlin Zou</name>
+    </author>
+    <arxiv:doi>10.1016/j.aim.2021.107780</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.aim.2021.107780" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.02227v2</id>
+    <title>Cameron-Liebler sets in Hamming graphs</title>
+    <updated>2020-05-07T01:27:43Z</updated>
+    <link href="https://arxiv.org/abs/2005.02227v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.02227v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we discuss Cameron-Liebler sets in Hamming graphs, obtain several equivalent definitions and present all classification results.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-03T08:48:53Z</published>
+    <arxiv:comment>This paper has been withdrawn by the authors because the main theorem of this paper can be proved by other paper's result easily</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jun Guo</name>
+    </author>
+    <author>
+      <name>Lingyu Wan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2004.02104v3</id>
+    <title>Cameron-Liebler sets in bilinear forms graphs</title>
+    <updated>2022-01-03T02:54:32Z</updated>
+    <link href="https://arxiv.org/abs/2004.02104v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2004.02104v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cameron-Liebler sets of subspaces in projective spaces were studied recently by Blokhuis, De Boeck and D'haeseleer (Des. Codes Cryptogr., 2019). In this paper, we discuss Cameron-Liebler sets in bilinear forms graphs, obtain several equivalent definitions and present some classification results.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-04-05T06:19:31Z</published>
+    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jun Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.12429v2</id>
+    <title>Cameron-Liebler $k$-sets in $\text{AG}(n,q)$</title>
+    <updated>2021-03-09T15:35:09Z</updated>
+    <link href="https://arxiv.org/abs/2003.12429v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.12429v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study Cameron-Liebler $k$-sets in the affine geometry, so sets of $k$-spaces in $\text{AG}(n, q)$. This generalizes research on Cameron-Liebler $k$-sets in the projective geometry $\text{PG}(n, q)$. Note that in algebraic combinatorics, Cameron-Liebler $k$-sets of $\text{AG}(n, q)$ correspond to certain equitable bipartitions of the Association scheme of $k$-spaces in $\text{AG}(n, q)$, while in the analysis of Boolean functions, they correspond to Boolean degree $1$ functions of $\text{AG}(n, q)$. We define Cameron-Liebler $k$-sets in $\text{AG}(n, q)$ by intersection properties with $k$-spreads and show the equivalence of several definitions. In particular, we investigate the relationship between Cameron-Liebler $k$-sets in $\text{AG}(n, q)$ and $\text{PG}(n, q)$. As a by-product, we calculate the character table of the association scheme of affine lines. Furthermore, we characterize the smallest examples of Cameron-Liebler $k$-sets. This paper focuses on $\text{AG}(n, q)$ for $n &gt; 3$, while the case for Cameron-Liebler line classes in $\text{AG}(3, q)$ was already treated separately.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-27T14:16:29Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Electronic journal of Combinatorics, 28(4):11, 2021</arxiv:journal_ref>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+    <arxiv:doi>10.37236/9469</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.37236/9469" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.06601v3</id>
+    <title>Remarks on the Erdős Matching Conjecture for Vector Spaces</title>
+    <updated>2020-07-20T10:54:44Z</updated>
+    <link href="https://arxiv.org/abs/2002.06601v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.06601v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 1965, Paul Erdős asked about the largest family $Y$ of $k$-sets in $\{ 1, \ldots, n \}$ such that $Y$ does not contain $s+1$ pairwise disjoint sets. This problem is commonly known as the Erdős Matching Conjecture. We investigate the $q$-analog of this question, that is we want to determine the size of a largest family $Y$ of $k$-spaces in $\mathbb{F}_q^n$ such that $Y$ does not contain $s+1$ pairwise disjoint $k$-spaces. Here we call two subspaces disjoint if they intersect trivially.
+  Our main result is, slightly simplified, that if $16 s \leq \min\{ q^{\frac{n-k}{4}},$ $q^{\frac{n-2k+1}{3}} \}$, then $Y$ is either small or a union of intersecting families. Thus we show the Erd\H{os} Matching Conjecture for this range. The proof uses a method due to Metsch. We also discuss constructions. In particular, we show that for larger $s$, there are large examples which are close in size to a union of intersecting families, but structurally different.
+  As an application, we discuss the close relationship between the Erdős Matching Conjecture for vector spaces and Cameron-Liebler line classes (and their generalization to $k$-spaces), a popular topic in finite geometry for the last 30 years. More specifically, we propose the Erdős Matching Conjecture (for vector spaces) as an interesting variation of the classical research on Cameron-Liebler line classes.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-16T15:41:40Z</published>
+    <arxiv:comment>13 pages, several mistakes corrected (thanks to referees)</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.02700v2</id>
+    <title>Cameron-Liebler line classes in AG(3,q)</title>
+    <updated>2021-03-09T15:29:32Z</updated>
+    <link href="https://arxiv.org/abs/2002.02700v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.02700v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The study of Cameron-Liebler line classes in PG($3,q$) arose from classifying specific collineation subgroups of PG($3,q$). Recently, these line classes were considered in new settings. In this point of view, we will generalize the concept of Cameron-Liebler line classes to AG($3,q$). In this article we define Cameron-Liebler line classes using the constant intersection property towards line spreads. The interesting fact about this generalization is the link these line classes have with Cameron-Liebler line classes in PG($3,q$). Next to giving this link, we will also give some equivalent ways to consider Cameron-Liebler line classes in AG($3,q$), some classification results and an example based on the example found in [3] and [6].</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-07T10:13:17Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Finite Fields and Their Applications, Volume 67, 2020, 101706, ISSN 1071-5797</arxiv:journal_ref>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+    <author>
+      <name>Andrea Svob</name>
+    </author>
+    <arxiv:doi>10.1016/j.ffa.2020.101706</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ffa.2020.101706" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.04130v1</id>
+    <title>On tight sets of hyperbolic quadrics</title>
+    <updated>2019-11-11T08:21:39Z</updated>
+    <link href="https://arxiv.org/abs/1911.04130v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.04130v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove that the parameter $x$ of a tight set $\mathcal{T}$ of a hyperbolic quadric $\mathsf{Q}^+(2n+1,q)$ of an odd rank $n+1$ satisfies ${x\choose 2}+w(w-x)\equiv 0\mod q+1$, where $w$ is the number of points of $\mathcal{T}$ in any generator of $\mathsf{Q}^+(2n+1,q)$. As this modular equation should have an integer solution in $w$ if such a $\mathcal{T}$ exists, this condition rules out roughly at least one half of all possible parameters $x$. It generalizes a previous result by the author and K. Metsch shown for tight sets of a hyperbolic quadric $\mathsf{Q}^+(5,q)$ (also known as Cameron-Liebler line classes in $\mathrm{PG}(3,q)$).</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-11T08:21:39Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Alexander L. Gavrilyuk</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.01252v1</id>
+    <title>Equivalent definitions for (degree one) Cameron-Liebler classes of generators in finite classical polar spaces</title>
+    <updated>2019-02-04T15:27:25Z</updated>
+    <link href="https://arxiv.org/abs/1902.01252v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.01252v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article, we study degree one Cameron-Liebler sets of generators in all finite classical polar spaces, which is a particular type of a Cameron-Liebler set of generators in this polar space, [9]. These degree one Cameron-Liebler sets are defined similar to the Boolean degree one functions, [15]. We summarize the equivalent definitions for these sets and give a classification result for the degree one Cameron-Liebler sets in the polar spaces W(5,q) and Q(6,q).</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-04T15:27:25Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Maarten De Boeck</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.09118v1</id>
+    <title>Cameron-Liebler line classes of ${\rm PG}(3,q)$ admitting ${\rm PGL}(2,q)$</title>
+    <updated>2018-07-24T13:59:54Z</updated>
+    <link href="https://arxiv.org/abs/1807.09118v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.09118v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we describe an infinite family of Cameron-Liebler line classes of ${\rm PG}(3,q)$ with parameter $(q^2 + 1)/2$, $q\equiv 1\pmod{4}$. The example obtained admits ${\rm PGL}(2,q)$ as an automorphism group and it is shown to be isomorphic to none of the infinite families known so far whenever $q \ge 9$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-24T13:59:54Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Antonio Cossidente</name>
+    </author>
+    <author>
+      <name>Francesco Pavese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1805.09539v3</id>
+    <title>Cameron-Liebler sets of k-spaces in PG(n,q)</title>
+    <updated>2020-11-24T07:29:16Z</updated>
+    <link href="https://arxiv.org/abs/1805.09539v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1805.09539v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cameron-Liebler sets of k-spaces were introduced recently by Y. Filmus and F. Ihringer. We list several equivalent definitions for these Cameron-Liebler sets, by making a generalization of known results about Cameron-Liebler line sets in PG(n, q) and Cameron-Liebler sets of k-spaces in PG(2k + 1, q). We also present a classification result.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-05-24T08:04:56Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Aart Blokhuis</name>
+    </author>
+    <author>
+      <name>Maarten De Boeck</name>
+    </author>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1803.10442v1</id>
+    <title>Cameron-Liebler line classes in ${\rm PG}(3,5)$</title>
+    <updated>2018-03-28T07:54:25Z</updated>
+    <link href="https://arxiv.org/abs/1803.10442v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1803.10442v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We complete a classification of Cameron-Liebler line classes in ${\rm PG}(3,5)$, and show in a uniform way all non-existence results for those in ${\rm PG}(3,q)$, $q\leq 5$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-03-28T07:54:25Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Alexander L. Gavrilyuk</name>
+    </author>
+    <author>
+      <name>Ilia Matkin</name>
+    </author>
+    <arxiv:doi>10.1002/jcd.21625</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1002/jcd.21625" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1801.06034v4</id>
+    <title>Boolean degree 1 functions on some classical association schemes</title>
+    <updated>2020-10-07T09:49:11Z</updated>
+    <link href="https://arxiv.org/abs/1801.06034v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1801.06034v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate Boolean degree 1 functions for several classical association schemes, including Johnson graphs, Grassmann graphs, graphs from polar spaces, and bilinear forms graphs, as well as some other domains such as multislices (Young subgroups of the symmetric group). In some settings, Boolean degree 1 functions are also known as \textit{completely regular strength 0 codes of covering radius 1}, \textit{Cameron--Liebler line classes}, and \textit{tight sets}.
+  We classify all Boolean degree $1$ functions on the multislice. On the Grassmann scheme $J_q(n, k)$ we show that all Boolean degree $1$ functions are trivial for $n \geq 5$, $k, n-k \geq 2$ and $q \in \{ 2, 3, 4, 5 \}$, and that for general $q$, the problem can be reduced to classifying all Boolean degree $1$ functions on $J_q(n, 2)$. We also consider polar spaces and the bilinear forms graphs, giving evidence that all Boolean degree $1$ functions are trivial for appropriate choices of the parameters.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-01-18T14:26:05Z</published>
+    <arxiv:comment>22 pages; accepted by JCTA; corrected Conjecture 6.1</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Yuval Filmus</name>
+    </author>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1712.06176v2</id>
+    <title>Cameron-Liebler sets of generators in finite classical polar spaces</title>
+    <updated>2019-05-07T09:15:42Z</updated>
+    <link href="https://arxiv.org/abs/1712.06176v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1712.06176v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cameron-Liebler sets were originally defined as collections of lines (`line classes') in $\mathrm{PG}(3,q)$ sharing certain properties with line classes of symmetric tactical decompositions. While there are many equivalent characterisations, these objects are defined as sets of lines whose characteristic vector lies in the image of the transpose of the point-line incidence matrix of $\mathrm{PG}(3,q)$, and so combinatorially they behave like a union of pairwise disjoint point-pencils. Recently, the concept of a Cameron-Liebler set has been generalised to several other settings. In this article we introduce Cameron-Liebler sets of generators in finite classical polar spaces. For each of the polar spaces we give a list of characterisations that mirrors those for Cameron-Liebler line sets, and also prove some classification results.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-12-17T20:27:56Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>J. Comb. Theory Ser. A 167 (2019) 340-388</arxiv:journal_ref>
+    <author>
+      <name>Maarten De Boeck</name>
+    </author>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+    <author>
+      <name>Andrea Svob</name>
+    </author>
+    <arxiv:doi>10.1016/j.jcta.2019.05.005</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.jcta.2019.05.005" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1707.01878v1</id>
+    <title>New Cameron-Liebler line classes with parameter $\frac{q^2+1}{2}$</title>
+    <updated>2017-07-06T17:34:46Z</updated>
+    <link href="https://arxiv.org/abs/1707.01878v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1707.01878v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>New families of Cameron-Liebler line classes of ${\rm PG}(3,q)$, $q\ge 7$ odd, with parameter $(q^2+1)/2$ are constructed.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-07-06T17:34:46Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>A. Cossidente</name>
+    </author>
+    <author>
+      <name>F. Pavese</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1609.03774v2</id>
+    <title>Derivation of Cameron-Liebler line classes</title>
+    <updated>2018-05-24T08:19:33Z</updated>
+    <link href="https://arxiv.org/abs/1609.03774v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1609.03774v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct a new infinite family of Cameron-Liebler line classes in $PG(3,q)$ with parameter $x=\frac{q^2+1}{2}$ for all odd $q$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-09-13T11:36:58Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Gavrilyuk, A.L., Matkin, I. &amp; Penttila, T. Des. Codes Cryptogr. (2018) 86: 231</arxiv:journal_ref>
+    <author>
+      <name>Alexander L. Gavrilyuk</name>
+    </author>
+    <author>
+      <name>Ilia Matkin</name>
+    </author>
+    <author>
+      <name>Tim Penttila</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-017-0338-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-017-0338-4" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1601.03628v1</id>
+    <title>The Cameron-Liebler problem for sets</title>
+    <updated>2016-01-14T15:46:24Z</updated>
+    <link href="https://arxiv.org/abs/1601.03628v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1601.03628v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cameron-Liebler line classes and Cameron-Liebler k-classes in PG(2k+1,q) are currently receiving a lot of attention. Links with the Erdős-Ko-Rado results in finite projective spaces occurred. We introduce here in this article the similar problem on Cameron-Liebler classes of sets, and solve this problem completely, by making links to the classical Erdős-Ko-Rado result on sets. We also present a characterisation theorem for the Cameron-Liebler classes of sets.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-01-14T15:46:24Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Maarten De Boeck</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+    <author>
+      <name>Andrea Švob</name>
+    </author>
+    <arxiv:doi>10.1016/j.disc.2015.09.024</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.disc.2015.09.024" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1409.5634v1</id>
+    <title>A new family of tight sets in $\mathcal{Q}^{+}(5,q)$</title>
+    <updated>2014-09-19T12:53:43Z</updated>
+    <link href="https://arxiv.org/abs/1409.5634v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.5634v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we describe a new infinite family of $\frac{q^{2}-1}{2}$-tight sets in the hyperbolic quadrics $\mathcal{Q}^{+}(5,q)$, for $q \equiv 5 \mbox{ or } 9 \bmod{12}$. Under the Klein correspondence, these correspond to Cameron--Liebler line classes of ${\rm PG}(3,q)$ having parameter $\frac{q^{2}-1}{2}$. This is the second known infinite family of nontrivial Cameron--Liebler line classes, the first family having been described by Bruen and Drudge with parameter $\frac{q^{2}+1}{2}$ in ${\rm PG}(3,q)$ for all odd $q$.
+  The study of Cameron--Liebler line classes is closely related to the study of symmetric tactical decompositions of ${\rm PG}(3,q)$ (those having the same number of point classes as line classes). We show that our new examples occur as line classes in such a tactical decomposition when $q \equiv 9 \bmod 12$ (so $q = 3^{2e}$ for some positive integer $e$), providing an infinite family of counterexamples to a conjecture made by Cameron and Liebler in 1982; the nature of these decompositions allows us to also prove the existence of a set of type $\left(\frac{1}{2}(3^{2e}-3^{e}), \frac{1}{2}(3^{2e}+3^{e}) \right)$ in the affine plane ${\rm AG}(2,3^{2e})$ for all positive integers $e$. This proves a conjecture made by Rodgers in his PhD thesis.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-09-19T12:53:43Z</published>
+    <arxiv:comment>27 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Des. Codes Cryptogr. 78, 655-678 (2016)</arxiv:journal_ref>
+    <author>
+      <name>Jan De Beule</name>
+    </author>
+    <author>
+      <name>Jeroen Demeyer</name>
+    </author>
+    <author>
+      <name>Klaus Metsch</name>
+    </author>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-014-0023-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-014-0023-9" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1406.6526v2</id>
+    <title>Cameron-Liebler line classes with parameter $x=\frac{q^2-1}{2}$</title>
+    <updated>2015-02-10T04:01:10Z</updated>
+    <link href="https://arxiv.org/abs/1406.6526v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.6526v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we give an algebraic construction of a new infinite family of Cameron-Liebler line classes with parameter $x=\frac{q^2-1}{2}$ for $q\equiv 5$ or $9\pmod{12}$, which generalizes the examples found by Rodgers in \cite{rodgers} through a computer search. Furthermore, in the case where $q$ is an even power of $3$, we construct the first infinite family of affine two-intersection sets in $\mathrm{AG}(2,q)$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-25T11:25:33Z</published>
+    <arxiv:comment>22 pages, reviced version</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Tao Feng</name>
+    </author>
+    <author>
+      <name>Koji Momihara</name>
+    </author>
+    <author>
+      <name>Qing Xiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1205.2351v2</id>
+    <title>A note on Cameron - Liebler line classes in PG(n,4)</title>
+    <updated>2012-08-28T05:23:07Z</updated>
+    <link href="https://arxiv.org/abs/1205.2351v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1205.2351v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A {\it Cameron -- Liebler line class} ${\cal L}$ with parameter $x$ is a set of lines of projective geometry $PG(3,q)$ such that each line of ${\cal L}$ meets exactly $x(q+1)+q^2-1$ lines of ${\cal L}$ and each line that is not from ${\cal L}$ meets exactly $x(q+1)$ lines of ${\cal L}$. In this paper, we obtain a classification of Cameron -- Liebler line classes in PG(3,4) and a classification of their generalization in PG(n,4), $n\geqslant 4$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-05-10T19:16:13Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Alexander L. Gavrilyuk</name>
+    </author>
+    <author>
+      <name>Ivan Y. Mogilnykh</name>
+    </author>
+  </entry>
+</feed>

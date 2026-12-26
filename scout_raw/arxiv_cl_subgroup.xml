@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/nX8JvOt52QVPfBzSEGZCW4LacZ0</id>
+  <title>arXiv Query: search_query=all:"Cameron-Liebler" AND all:"subgroup"&amp;id_list=&amp;start=0&amp;max_results=50</title>
+  <updated>2026-12-23T22:01:17Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Cameron-Liebler%22+AND+all:%22subgroup%22&amp;start=0&amp;max_results=50&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>50</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2002.02700v2</id>
+    <title>Cameron-Liebler line classes in AG(3,q)</title>
+    <updated>2021-03-09T15:29:32Z</updated>
+    <link href="https://arxiv.org/abs/2002.02700v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.02700v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The study of Cameron-Liebler line classes in PG($3,q$) arose from classifying specific collineation subgroups of PG($3,q$). Recently, these line classes were considered in new settings. In this point of view, we will generalize the concept of Cameron-Liebler line classes to AG($3,q$). In this article we define Cameron-Liebler line classes using the constant intersection property towards line spreads. The interesting fact about this generalization is the link these line classes have with Cameron-Liebler line classes in PG($3,q$). Next to giving this link, we will also give some equivalent ways to consider Cameron-Liebler line classes in AG($3,q$), some classification results and an example based on the example found in [3] and [6].</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-07T10:13:17Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Finite Fields and Their Applications, Volume 67, 2020, 101706, ISSN 1071-5797</arxiv:journal_ref>
+    <author>
+      <name>Jozefien D'haeseleer</name>
+    </author>
+    <author>
+      <name>Jonathan Mannaert</name>
+    </author>
+    <author>
+      <name>Leo Storme</name>
+    </author>
+    <author>
+      <name>Andrea Svob</name>
+    </author>
+    <arxiv:doi>10.1016/j.ffa.2020.101706</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.ffa.2020.101706" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.16352v1</id>
+    <title>Cameron-Liebler line classes</title>
+    <updated>2020-06-29T20:17:26Z</updated>
+    <link href="https://arxiv.org/abs/2006.16352v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.16352v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>New examples of Cameron-Liebler line classes in $\mathrm{PG}(3,q)$ are given with parameter $\frac{1}{2}(q^2 -1)$. These examples have been constructed for many odd values of $q$ using a computer search, by forming a union of line orbits from a cyclic collineation group acting on the space. While there are many equivalent characterizations of these objects, perhaps the most significant is that a set of lines $\mathcal{L}$ in $\mathrm{PG}(3,q)$ is a Cameron-Liebler line class with parameter $x$ if and only if every spread $\mathcal{S}$ of the space shares precisely $x$ lines with $\mathcal{L}$. These objects are related to generalizations of symmetric tactical decompositions of $\mathrm{PG}(3,q)$, as well as to subgroups of $\mathrm{PΓL}(4,q)$ having equally many orbits on points and lines of $\mathrm{PG}(3,q)$. Furthermore, in some cases the line classes we construct are related to two-intersection sets in $\mathrm{AG}(2,q)$. Since there are very few known examples of these sets for $q$ odd, any new results in this direction are of particular interest.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-29T20:17:26Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Des. Codes Cryptogr. 68 (2013), 33-37</arxiv:journal_ref>
+    <author>
+      <name>Morgan Rodgers</name>
+    </author>
+    <arxiv:doi>10.1007/s10623-011-9581-2</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s10623-011-9581-2" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1801.06034v4</id>
+    <title>Boolean degree 1 functions on some classical association schemes</title>
+    <updated>2020-10-07T09:49:11Z</updated>
+    <link href="https://arxiv.org/abs/1801.06034v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1801.06034v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate Boolean degree 1 functions for several classical association schemes, including Johnson graphs, Grassmann graphs, graphs from polar spaces, and bilinear forms graphs, as well as some other domains such as multislices (Young subgroups of the symmetric group). In some settings, Boolean degree 1 functions are also known as \textit{completely regular strength 0 codes of covering radius 1}, \textit{Cameron--Liebler line classes}, and \textit{tight sets}.
+  We classify all Boolean degree $1$ functions on the multislice. On the Grassmann scheme $J_q(n, k)$ we show that all Boolean degree $1$ functions are trivial for $n \geq 5$, $k, n-k \geq 2$ and $q \in \{ 2, 3, 4, 5 \}$, and that for general $q$, the problem can be reduced to classifying all Boolean degree $1$ functions on $J_q(n, 2)$. We also consider polar spaces and the bilinear forms graphs, giving evidence that all Boolean degree $1$ functions are trivial for appropriate choices of the parameters.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-01-18T14:26:05Z</published>
+    <arxiv:comment>22 pages; accepted by JCTA; corrected Conjecture 6.1</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Yuval Filmus</name>
+    </author>
+    <author>
+      <name>Ferdinand Ihringer</name>
+    </author>
+  </entry>
+</feed>

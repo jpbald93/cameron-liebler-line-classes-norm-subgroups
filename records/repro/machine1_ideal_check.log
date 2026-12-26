@@ -1,0 +1,20 @@
+m=5 q=11: 20 distinct profiles, N(I_m) = 11, q^rho = 11^1 = 11, equal: True
+m=5 q=31: 40 distinct profiles, N(I_m) = 31, q^rho = 31^1 = 31, equal: True
+m=5 q=41: 45 distinct profiles, N(I_m) = 41, q^rho = 41^1 = 41, equal: True
+m=7 q=29: 42 distinct profiles, N(I_m) = 841, q^rho = 29^2 = 841, equal: True
+m=7 q=43: 63 distinct profiles, N(I_m) = 1849, q^rho = 43^2 = 1849, equal: True
+m=8 q=9: 32 distinct profiles, N(I_m) = 9, q^rho = 9^1 = 9, equal: True
+m=8 q=17: 48 distinct profiles, N(I_m) = 17, q^rho = 17^1 = 17, equal: True
+m=8 q=25: 72 distinct profiles, N(I_m) = 25, q^rho = 25^1 = 25, equal: True
+m=8 q=41: 96 distinct profiles, N(I_m) = 41, q^rho = 41^1 = 41, equal: True
+m=9 q=19: 24 distinct profiles, N(I_m) = 361, q^rho = 19^2 = 361, equal: True
+m=9 q=37: 36 distinct profiles, N(I_m) = 1369, q^rho = 37^2 = 1369, equal: True
+m=12 q=13: 24 distinct profiles, N(I_m) = 13, q^rho = 13^1 = 13, equal: True
+m=12 q=25: 40 distinct profiles, N(I_m) = 25, q^rho = 25^1 = 25, equal: True
+m=12 q=37: 52 distinct profiles, N(I_m) = 37, q^rho = 37^1 = 37, equal: True
+m=14 q=29: 140 distinct profiles, N(I_m) = 841, q^rho = 29^2 = 841, equal: True
+m=15 q=31: 60 distinct profiles, N(I_m) = 29791, q^rho = 31^3 = 29791, equal: True
+m=16 q=17: 96 distinct profiles, N(I_m) = 4913, q^rho = 17^3 = 4913, equal: True
+m=18 q=37: 84 distinct profiles, N(I_m) = 1369, q^rho = 37^2 = 1369, equal: True
+m=20 q=41: 280 distinct profiles, N(I_m) = 1681, q^rho = 41^2 = 1681, equal: True
+m <= 3000: tau(m) = 0 exactly for [1, 2, 3, 4, 6, 10]; rho + tau = phi/2 for 4 <= m <= 3000; max of phi(m)/tau(m) over tau >= 1 is 10 at m = 22

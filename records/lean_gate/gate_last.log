@@ -1,0 +1,42 @@
+gate.sh 2026-12-23 23:15:00 UTC in ~//normcl_generallean
+sources: NormCL2.lean NormCL2/Bridge.lean NormCL2/Core.lean 
+stage 0: no forbidden tokens
+--- lake build (exit 0)
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+⚠ [7541/7545] Replayed NormCL2.Core
+warning: NormCL2/Core.lean:73:45: unused variable `h3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (7545 jobs).
+--- lake env lean checks/AxiomsGate.lean (exit 0)
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+'NormCL2.sum_sq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.three_in_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.range_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.eisenstein_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.no_two_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.no_one_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.order_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.norm_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.tau_zero_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.rho_tau_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_sum_sq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_three_in_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_range_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_eisenstein_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_no_two_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_no_one_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_order_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_norm_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_tau_zero_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_rho_tau_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_rho_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NormCL2.bridge_tau_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+stage 2: 24 REQUIRED declarations, standard axioms only
+--- lake env lean checks/AxiomsSweep.lean (exit 0)
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+SWEEP 26 constants, 0 nonstandard
+stage 3: sweep of 26 NormCL2 constants, standard axioms only
+PASS (24 declarations, standard axioms only)

@@ -1,0 +1,24 @@
+q= 11 m= 5 phi=4: distinct S=  20 N(I)=11 = {11: 1}  q^(phi/2)=121  prod max|S|=789.5  => order-m component vanishes for every N0 < 2.91
+q= 31 m= 5 phi=4: distinct S=  40 N(I)=31 = {31: 1}  q^(phi/2)=961  prod max|S|=1.119e+04  => order-m component vanishes for every N0 < 4.36
+q= 41 m= 5 phi=4: distinct S=  45 N(I)=41 = {41: 1}  q^(phi/2)=1681  prod max|S|=2.017e+04  => order-m component vanishes for every N0 < 4.71
+q= 61 m= 5 phi=4: distinct S=  55 N(I)=61 = {61: 1}  q^(phi/2)=3721  prod max|S|=4.585e+04  => order-m component vanishes for every N0 < 5.24
+q= 29 m= 7 phi=6: distinct S=  42 N(I)=841 = {29: 2}  q^(phi/2)=2.439e+04  prod max|S|=6.013e+05  => order-m component vanishes for every N0 < 2.99
+q= 43 m= 7 phi=6: distinct S=  63 N(I)=1849 = {43: 2}  q^(phi/2)=7.951e+04  prod max|S|=4.062e+06  => order-m component vanishes for every N0 < 3.61
+q= 17 m= 8 phi=4: distinct S=  48 N(I)=17 = {17: 1}  q^(phi/2)=289  prod max|S|=1931  => order-m component vanishes for every N0 < 3.26
+q= 41 m= 8 phi=4: distinct S=  96 N(I)=41 = {41: 1}  q^(phi/2)=1681  prod max|S|=2.041e+04  => order-m component vanishes for every N0 < 4.72
+q= 73 m= 8 phi=4: distinct S= 192 N(I)=73 = {73: 1}  q^(phi/2)=5329  prod max|S|=7.015e+04  => order-m component vanishes for every N0 < 5.57
+q= 19 m= 9 phi=6: distinct S=  24 N(I)=361 = {19: 2}  q^(phi/2)=6859  prod max|S|=2.724e+05  => order-m component vanishes for every N0 < 3.02
+q= 37 m= 9 phi=6: distinct S=  36 N(I)=1369 = {37: 2}  q^(phi/2)=5.065e+04  prod max|S|=2.427e+06  => order-m component vanishes for every N0 < 3.48
+q= 13 m=12 phi=4: distinct S=  24 N(I)=13 = {13: 1}  q^(phi/2)=169  prod max|S|=1934  => order-m component vanishes for every N0 < 3.49
+q= 37 m=12 phi=4: distinct S=  52 N(I)=37 = {37: 1}  q^(phi/2)=1369  prod max|S|=1.693e+04  => order-m component vanishes for every N0 < 4.63
+q= 61 m=12 phi=4: distinct S=  80 N(I)=61 = {61: 1}  q^(phi/2)=3721  prod max|S|=5.27e+04  => order-m component vanishes for every N0 < 5.42
+q= 29 m=14 phi=6: distinct S= 140 N(I)=841 = {29: 2}  q^(phi/2)=2.439e+04  prod max|S|=7.119e+05  => order-m component vanishes for every N0 < 3.08
+q= 31 m=15 phi=8: distinct S=  60 N(I)=29791 = {31: 3}  q^(phi/2)=9.235e+05  prod max|S|=1.454e+08  => order-m component vanishes for every N0 < 2.89
+q= 17 m=16 phi=8: distinct S=  96 N(I)=4913 = {17: 3}  q^(phi/2)=8.352e+04  prod max|S|=4.218e+06  => order-m component vanishes for every N0 < 2.33
+q= 37 m=18 phi=6: distinct S=  84 N(I)=1369 = {37: 2}  q^(phi/2)=5.065e+04  prod max|S|=2.131e+06  => order-m component vanishes for every N0 < 3.40
+q= 41 m=20 phi=8: distinct S= 280 N(I)=1681 = {41: 2}  q^(phi/2)=2.826e+06  prod max|S|=2.678e+08  => order-m component vanishes for every N0 < 4.47
+q=  9 m= 8 phi=4: distinct S=  32 N(I)=9 = {3: 2}  q^(phi/2)=81  prod max|S|=729  => order-m component vanishes for every N0 < 3.00
+q= 25 m= 8 phi=4: distinct S=  72 N(I)=25 = {5: 2}  q^(phi/2)=625  prod max|S|=9492  => order-m component vanishes for every N0 < 4.41
+q= 25 m=12 phi=4: distinct S=  40 N(I)=25 = {5: 2}  q^(phi/2)=625  prod max|S|=9212  => order-m component vanishes for every N0 < 4.38
+q= 49 m=12 phi=4: distinct S=  68 N(I)=49 = {7: 2}  q^(phi/2)=2401  prod max|S|=3.063e+04  => order-m component vanishes for every N0 < 5.00
+q= 49 m=16 phi=8: distinct S= 240 N(I)=117649 = {7: 6}  q^(phi/2)=5.765e+06  prod max|S|=8.586e+08  => order-m component vanishes for every N0 < 3.04

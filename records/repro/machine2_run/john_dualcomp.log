@@ -1,0 +1,4 @@
+q=17: (kind, complement is a correlation image, self-dual): number of classes = {('second', True, True): 16, ('Fc', False, True): 16, ('F', False, True): 16, ('L_z', True, True): 4}
+q=29: (kind, complement is a correlation image, self-dual): number of classes = {('F', False, True): 28, ('second', True, False): 56, ('Fc', False, True): 28, ('L_z', True, True): 4}
+q=41: (kind, complement is a correlation image, self-dual): number of classes = {('F', False, True): 40, ('second', True, False): 80, ('L_z', True, True): 4, ('Fc', False, True): 40}
+q=53: (kind, complement is a correlation image, self-dual): number of classes = {('F', False, True): 52, ('second', True, False): 104, ('Fc', False, True): 52, ('L_z', True, True): 4}

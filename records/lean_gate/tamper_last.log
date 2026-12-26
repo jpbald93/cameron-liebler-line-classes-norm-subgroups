@@ -1,0 +1,42 @@
+ok sum_sq_three_factor rejected (exit 1)
+a✝ : 1 / 9 < a ^ 2 + b ^ 2
+⊢ False
+failed
+NormCL2/Core.lean:73:45: warning: unused variable `h3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ok three_in_interval_bound rejected (exit 1)
+a✝ : 1 / 9 < a ^ 2 + b ^ 2
+⊢ False
+failed
+NormCL2/Core.lean:73:45: warning: unused variable `h3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ok eisenstein_norm_one rejected (exit 1)
+a✝ : a ^ 2 - a * b + b ^ 2 < 2
+⊢ False
+failed
+NormCL2/Core.lean:73:45: warning: unused variable `h3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ok order_two_coeff rejected (exit 1)
+a✝ : N < 4 * |a|
+⊢ False
+failed
+NormCL2/Core.lean:73:45: warning: unused variable `h3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ok order_ten_factor rejected (exit 1)
+e3 : r₃ ^ 2 = 2 * r₁ * r₃
+hne : ¬r₁ = 0
+hp : 0 < r₁
+a✝ : -(r₁ * r₃ * 2) + r₁ ^ 2 < 0
+⊢ False
+failed
+ok rho_tau_values_five rejected (exit 1)
+                  rho 12 = 1 ∧
+                    tau 12 = 1 ∧
+                      rho 15 = 3 ∧
+                        tau 15 = 1 ∧
+                          rho 16 = 3 ∧ tau 16 = 1 ∧ rho 20 = 2 ∧ tau 20 = 2 ∧ rho 4 = 1 ∧ rho 6 = 1 ∧ rho 10 = 2
+is false

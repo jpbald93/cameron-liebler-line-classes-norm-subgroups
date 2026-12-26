@@ -1,0 +1,46 @@
+You are given a short mathematical text about elementary statements on real numbers, integers and natural numbers. Read ONLY the text below; read nothing else and use no external source.
+
+Your task: write a single self-contained Lean 4 file (Lean 4.25.0 with Mathlib) that restates, as formal statements, the numbered items of the text. Use your own Lean definitions/notations for the objects in the text (real numbers, integers, natural numbers, finite sets). Do not attempt proofs: end every statement with `:= by sorry`. There are thirteen numbered items; the two definitions (items 10 and 11) should be written as Lean `def`s named `BlindRho` and `BlindTau`, and every other item as one `theorem blind_<i>` named by its item number (e.g. theorem blind_1 for item 1, theorem blind_12 for item 12, theorem blind_13 for item 13). Each statement must be preceded by a comment line naming the item. Do not mention any paper, author, or code repository. Reply with the Lean code block only, then one short paragraph listing any ambiguity you had to resolve.
+
+TEXT:
+
+Twelve elementary statements about real numbers, integers and natural numbers:
+a self-contained extract.
+
+1 (sum of squares). For real numbers a, b:
+(2a)^2 + (-a - sqrt(3)*b)^2 + (-a + sqrt(3)*b)^2 = 6*(a^2 + b^2).
+
+2 (three in an interval). Let x, y, z be real numbers with x + y + z = 0, |x - y| <= 1,
+|y - z| <= 1 and |x - z| <= 1. Then x^2 + y^2 + z^2 <= 2/3.
+
+3 (range bound). Let a, b be real numbers such that |2a - (-a - sqrt(3)*b)| <= 1,
+|(-a - sqrt(3)*b) - (-a + sqrt(3)*b)| <= 1 and |2a - (-a + sqrt(3)*b)| <= 1. Then
+a^2 + b^2 <= 1/9.
+
+4 (Eisenstein norm). Let a, b be integers, not both zero. Then 1 <= a^2 - a*b + b^2.
+
+5 (no two values). Let q, n1, n2 be integers with q >= 2, n1 + n2 = q + 1 and
+n1^2 + n2^2 - n1*n2 = q. Then absurdity (no such integers exist).
+
+6 (no one value). For every integer q >= 1, (q + 1)^2 != q.
+
+7 (order two). Let c, a, N be integers with c != 0 and 2*|c*a| <= N. Then 2*|a| <= N.
+
+8 (order ten). Let r1, r3 be nonnegative real numbers with r1^2 = 2*r3*r1 and r3^2 = 2*r1*r3.
+Then r1 = 0.
+
+9 (norm step). Let NI, Nc, B, Q be real numbers with NI > 0, Q > 0, 1/NI <= Nc and Nc <= B/Q.
+Then Q <= NI*B.
+
+10 (definition of rho). For a natural number m, rho(m) is the number of integers r with
+0 <= r < m, gcd(r, m) = 1 and 3*r < m.
+
+11 (definition of tau). For a natural number m, tau(m) is the number of integers r with
+0 <= r < m, gcd(r, m) = 1, m < 3*r and 2*r < m.
+
+12 (sampled values). rho(5) = 1, tau(5) = 1, rho(7) = 2, tau(7) = 1, rho(8) = 1, tau(8) = 1,
+rho(9) = 2, tau(9) = 1, rho(12) = 1, tau(12) = 1, rho(15) = 3, tau(15) = 1, rho(16) = 3,
+tau(16) = 1, rho(20) = 2, tau(20) = 2, rho(4) = 1, rho(6) = 1, rho(10) = 2.
+
+13 (zero list). For every natural number m with 1 <= m <= 60: tau(m) = 0 if and only if
+m is one of 1, 2, 3, 4, 6, 10.

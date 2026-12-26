@@ -1,0 +1,12 @@
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+~//reformal/PaperNormGeneralBlind.lean:4:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:9:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:15:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:22:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:27:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:32:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:36:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:41:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:47:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:61:8: warning: declaration uses 'sorry'
+~//reformal/PaperNormGeneralBlind.lean:74:8: warning: declaration uses 'sorry'

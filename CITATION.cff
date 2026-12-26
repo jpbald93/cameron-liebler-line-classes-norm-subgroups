@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you cite this deposit, please cite the paper."
+title: "Cameron–Liebler line classes of PG(3,q) invariant under norm subgroups, with a Lean 4 core"
+authors:
+  - family-names: Bald
+    given-names: Josh
+    orcid: "https://orcid.org/0009-0002-1317-6489"
+date-released: 2026-12-26
+version: "1.0.0"
+repository-code: "https://github.com/jpbald93/cameron-liebler-line-classes-norm-subgroups"
+license: CC-BY-4.0
+type: article
+abstract: >-
+  Let F = GF(q), E = GF(q^3) and PG(3,q) = PG(E ⊕ F). For N0 | q − 1 let
+  G(N0) be the group of collineations (v,t) ↦ (av,t) with N_{E/F}(a) an
+  N0-th power (for N0 = q − 1 the cyclic group of order q^2 + q + 1). We
+  study the G(N0)-invariant Cameron–Liebler line classes. In terms of the
+  characters of order dividing N0, a class is determined by boundary
+  conditions on the lines through P and in π and by subsets T_w ⊆ Z/N0
+  (w ∈ E \ F) whose Fourier coefficients are prescribed affine functions of
+  the character sums ∑_{t∈F} χ(N(t+w)). We derive four elimination results:
+  the components of order 2 and 3 vanish for q above quadratic bounds in N0;
+  those of orders 6 and 10 vanish once all components of orders outside
+  {1,4,6,10} vanish and e_j = 0 for j ≠ 0; and a component of any order m
+  with τ(m) ≥ 1 vanishes for q > (N0/2)^{φ(m)/τ(m)} if the character sums of
+  order m generate an ideal of norm at most q^{ρ(m)}. The exceptional orders
+  are exactly those with τ(m) = 0. Hence for N0 ∈ {2,3,6} every
+  G(N0)-invariant class is trivial (small q by computation), and under the
+  ideal hypothesis (checked in 24 cases, two in range) for large q the
+  classes are the 8 trivial ones and, when 4 | N0, 16 classes of parameters
+  (q^2 ± 1)/2, (q^2 + 3)/2. We give an exact census for every N0 | q − 1,
+  3 ≤ q ≤ 43, q = 47, and N0 = q − 1 for q = 49,53; the six large cases rest
+  on CP-SAT. For N0 = q − 1, G(q − 1) is the only cyclic group of
+  collineations of order q^2 + q + 1 up to conjugacy, so the census
+  classifies, up to equivalence, the classes admitting such a group. Besides
+  the known families it contains classes with the parameters of Rodgers'
+  sporadic examples (q = 27,32), classes with parameter (q+1)(q−3)/2 for
+  q = 23,47, and, for q = 17,29,41,53, classes with (q^2−1)/2 not equivalent
+  to the known family. An independent implementation agrees on 85 overlapping
+  census pairs and 19 of the 24 ideal norms.

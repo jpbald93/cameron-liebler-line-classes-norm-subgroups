@@ -1,0 +1,27 @@
+independent_general.py — written from the paper's statements, no supplement code.
+q=5 N0=2: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=5 N0=4: classes=24 (expected 24) nontrivial={Fraction(12, 1): 4, Fraction(13, 1): 8, Fraction(14, 1): 4} Thm1.1 |T_w|=2 OK
+q=7 N0=2: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=7 N0=3: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=7 N0=6: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=11 N0=2: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=11 N0=5: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=11 N0=10: classes=88 (expected 88) nontrivial={Fraction(48, 1): 10, Fraction(49, 1): 20, Fraction(50, 1): 10, Fraction(72, 1): 10, Fraction(73, 1): 20, Fraction(74, 1): 10} Thm1.1 |T_w|=4 OK
+q=13 N0=2: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=13 N0=3: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=13 N0=4: classes=24 (expected 24) nontrivial={Fraction(84, 1): 4, Fraction(85, 1): 8, Fraction(86, 1): 4} Thm1.1 |T_w|=2 OK
+q=13 N0=6: classes=8 (expected 8) nontrivial={} Thm1.1 |T_w|=0 OK
+q=13 N0=12: classes=24 (expected 24) nontrivial={Fraction(84, 1): 4, Fraction(85, 1): 8, Fraction(86, 1): 4} Thm1.1 |T_w|=6 OK
+Lemma 3.3 q=5: values OK got=[-3, -1, 1, 3] want=[-3, -1, 1, 3]
+Lemma 3.3 q=7: values OK got=[-5, -3, -1, 1, 3, 5] want=[-5, -3, -1, 1, 3, 5]
+Lemma 3.3 q=11: values OK got=[-5, -3, -1, 1, 3, 5] want=[-5, -3, -1, 1, 3, 5]
+Lemma 3.3 q=13: values OK got=[-7, -5, -3, -1, 1, 3, 5, 7] want=[-7, -5, -3, -1, 1, 3, 5, 7]
+Lemma 3.1 q=5: checked
+Lemma 3.1 q=7: checked
+Lemma 3.1 q=11: checked
+Lemma 3.1 q=13: checked
+Lemma 3.2 q=7: line sums True, S = Psi0 u - 1 True, line-sum values [-0.5, -0.5, 1.0]
+Lemma 3.2 q=13: line sums True, S = Psi0 u - 1 True, line-sum values [-0.5, -0.5, 1.0]
+Conjecture 1.3 (m,q)=(5,11): 20 distinct profiles, N(I_5) = 11, q^rho(5) = 11^1 = 11: OK
+Theorem 1.6(iii) polarity q=5 N0=4: 24 classes map to a class of the same parameter, 0 not: OK
+ALL INDEPENDENT CHECKS PASS

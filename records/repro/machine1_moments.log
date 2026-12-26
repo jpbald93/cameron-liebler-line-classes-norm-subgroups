@@ -1,0 +1,13 @@
+q=7 m=3: S values 3; |S+1|^2/q = [1.0, 1.0, 1.0]; ratios u = [np.complex128(1-0j), np.complex128(-0.5-0.866j), np.complex128(-0.5+0.866j)]
+q=7 m=6: sum|S|^2 over E\F = 2352.0, q^2(q^2-1) = 2352, max|S|^2/q = 4.000
+q=13 m=3: S values 3; |S+1|^2/q = [1.0, 1.0, 1.0]; ratios u = [np.complex128(1-0j), np.complex128(-0.5-0.866j), np.complex128(-0.5+0.866j)]
+q=13 m=4: sum|S|^2 over E\F = 28392.0, q^2(q^2-1) = 28392, max|S|^2/q = 1.000
+q=13 m=6: sum|S|^2 over E\F = 28392.0, q^2(q^2-1) = 28392, max|S|^2/q = 4.000
+q=13 m=12: sum|S|^2 over E\F = 28392.0, q^2(q^2-1) = 28392, max|S|^2/q = 3.477
+q=9 m=4: sum|S|^2 over E\F = 6480.0, q^2(q^2-1) = 6480, max|S|^2/q = 1.000
+q=9 m=8: sum|S|^2 over E\F = 6480.0, q^2(q^2-1) = 6480, max|S|^2/q = 3.000
+q=31 m=3: S values 3; |S+1|^2/q = [1.0, 1.0, 1.0]; ratios u = [np.complex128(1-0j), np.complex128(-0.5-0.866j), np.complex128(-0.5+0.866j)]
+q=31 m=5: sum|S|^2 over E\F = 922560.0, q^2(q^2-1) = 922560, max|S|^2/q = 3.203
+q=31 m=6: sum|S|^2 over E\F = 922560.0, q^2(q^2-1) = 922560, max|S|^2/q = 4.000
+q=31 m=10: sum|S|^2 over E\F = 922560.0, q^2(q^2-1) = 922560, max|S|^2/q = 4.000
+q=31 m=15: sum|S|^2 over E\F = 922560.0, q^2(q^2-1) = 922560, max|S|^2/q = 3.764

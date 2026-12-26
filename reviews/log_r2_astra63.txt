@@ -1,0 +1,1 @@
+ok: gpt-6.3-astra -> REVIEW_ASTRA63_R2.md (16990 chars, 279s) usage={'prompt_tokens': 38337, 'completion_tokens': 12643, 'total_tokens': 50980, 'prompt_tokens_details': {'cached_tokens': 0}}

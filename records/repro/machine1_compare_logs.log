@@ -1,0 +1,4 @@
+cases in the paper's logs: 85; in the recount: 118 (all complete: True); in both: 85
+cases of the paper's logs missing from the recount: []
+disagreements (number of types, number of classes, classes per parameter): []
+recount by exhaustive search: 81, by CP-SAT: 4; cases only in the recount: 33

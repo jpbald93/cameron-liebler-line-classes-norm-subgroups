@@ -1,0 +1,140 @@
+q=5 N0=4: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=5 N0=4: 24 classes; the polarity maps the list to itself and is an involution on it: True
+  x=12: 4 classes; orbits under collineations [4], stabilisers in N(R) [93]; orbits with dualities: 1
+  x=13: 8 classes; orbits under collineations [4, 4], stabilisers in N(R) [93, 93]; orbits with dualities: 1
+  x=14: 4 classes; orbits under collineations [4], stabilisers in N(R) [93]; orbits with dualities: 1
+q=8 N0=7: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=8 N0=7: 64 classes; the polarity maps the list to itself and is an involution on it: True
+  x=27: 7 classes; orbits under collineations [7], stabilisers in N(R) [657]; orbits with dualities: 1
+  x=28: 14 classes; orbits under collineations [7, 7], stabilisers in N(R) [657, 657]; orbits with dualities: 1
+  x=29: 7 classes; orbits under collineations [7], stabilisers in N(R) [657]; orbits with dualities: 1
+  x=36: 7 classes; orbits under collineations [7], stabilisers in N(R) [657]; orbits with dualities: 1
+  x=37: 14 classes; orbits under collineations [7, 7], stabilisers in N(R) [657, 657]; orbits with dualities: 1
+  x=38: 7 classes; orbits under collineations [7], stabilisers in N(R) [657]; orbits with dualities: 1
+q=9 N0=8: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=9 N0=8: 24 classes; the polarity maps the list to itself and is an involution on it: True
+  x=40: 4 classes; orbits under collineations [4], stabilisers in N(R) [1092]; orbits with dualities: 1
+  x=41: 8 classes; orbits under collineations [4, 4], stabilisers in N(R) [1092, 1092]; orbits with dualities: 1
+  x=42: 4 classes; orbits under collineations [4], stabilisers in N(R) [1092]; orbits with dualities: 1
+q=11 N0=10: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=11 N0=10: 88 classes; the polarity maps the list to itself and is an involution on it: True
+  x=48: 10 classes; orbits under collineations [10], stabilisers in N(R) [399]; orbits with dualities: 1
+  x=49: 20 classes; orbits under collineations [10, 10], stabilisers in N(R) [399, 399]; orbits with dualities: 1
+  x=50: 10 classes; orbits under collineations [10], stabilisers in N(R) [399]; orbits with dualities: 1
+  x=72: 10 classes; orbits under collineations [10], stabilisers in N(R) [399]; orbits with dualities: 1
+  x=73: 20 classes; orbits under collineations [10, 10], stabilisers in N(R) [399, 399]; orbits with dualities: 1
+  x=74: 10 classes; orbits under collineations [10], stabilisers in N(R) [399]; orbits with dualities: 1
+q=13 N0=12: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=13 N0=12: 24 classes; the polarity maps the list to itself and is an involution on it: True
+  x=84: 4 classes; orbits under collineations [4], stabilisers in N(R) [1647]; orbits with dualities: 1
+  x=85: 8 classes; orbits under collineations [4, 4], stabilisers in N(R) [1647, 1647]; orbits with dualities: 1
+  x=86: 4 classes; orbits under collineations [4], stabilisers in N(R) [1647]; orbits with dualities: 1
+q=17 N0=16: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=17 N0=16: 216 classes; the polarity maps the list to itself and is an involution on it: True
+  x=108: 16 classes; orbits under collineations [16], stabilisers in N(R) [921]; orbits with dualities: 1
+  x=109: 32 classes; orbits under collineations [16, 16], stabilisers in N(R) [921, 921]; orbits with dualities: 1
+  x=110: 16 classes; orbits under collineations [16], stabilisers in N(R) [921]; orbits with dualities: 1
+  x=144: 20 classes; orbits under collineations [4, 16], stabilisers in N(R) [3684, 921]; orbits with dualities: 2
+  x=145: 40 classes; orbits under collineations [4, 4, 16, 16], stabilisers in N(R) [3684, 3684, 921, 921]; orbits with dualities: 2
+  x=146: 20 classes; orbits under collineations [4, 16], stabilisers in N(R) [3684, 921]; orbits with dualities: 2
+  x=180: 16 classes; orbits under collineations [16], stabilisers in N(R) [921]; orbits with dualities: 1
+  x=181: 32 classes; orbits under collineations [16, 16], stabilisers in N(R) [921, 921]; orbits with dualities: 1
+  x=182: 16 classes; orbits under collineations [16], stabilisers in N(R) [921]; orbits with dualities: 1
+q=23 N0=22: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=23 N0=22: 360 classes; the polarity maps the list to itself and is an involution on it: True
+  x=192: 22 classes; orbits under collineations [22], stabilisers in N(R) [1659]; orbits with dualities: 1
+  x=193: 44 classes; orbits under collineations [22, 22], stabilisers in N(R) [1659, 1659]; orbits with dualities: 1
+  x=194: 22 classes; orbits under collineations [22], stabilisers in N(R) [1659]; orbits with dualities: 1
+  x=240: 22 classes; orbits under collineations [22], stabilisers in N(R) [1659]; orbits with dualities: 1
+  x=241: 44 classes; orbits under collineations [22, 22], stabilisers in N(R) [1659, 1659]; orbits with dualities: 1
+  x=242: 22 classes; orbits under collineations [22], stabilisers in N(R) [1659]; orbits with dualities: 1
+  x=288: 22 classes; orbits under collineations [22], stabilisers in N(R) [1659]; orbits with dualities: 1
+  x=289: 44 classes; orbits under collineations [22, 22], stabilisers in N(R) [1659, 1659]; orbits with dualities: 1
+  x=290: 22 classes; orbits under collineations [22], stabilisers in N(R) [1659]; orbits with dualities: 1
+  x=336: 22 classes; orbits under collineations [22], stabilisers in N(R) [1659]; orbits with dualities: 1
+  x=337: 44 classes; orbits under collineations [22, 22], stabilisers in N(R) [1659, 1659]; orbits with dualities: 1
+  x=338: 22 classes; orbits under collineations [22], stabilisers in N(R) [1659]; orbits with dualities: 1
+q=25 N0=24: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=25 N0=24: 24 classes; the polarity maps the list to itself and is an involution on it: True
+  x=312: 4 classes; orbits under collineations [4], stabilisers in N(R) [23436]; orbits with dualities: 1
+  x=313: 8 classes; orbits under collineations [4, 4], stabilisers in N(R) [23436, 23436]; orbits with dualities: 1
+  x=314: 4 classes; orbits under collineations [4], stabilisers in N(R) [23436]; orbits with dualities: 1
+q=27 N0=26: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=27 N0=26: 112 classes; the polarity maps the list to itself and is an involution on it: True
+  x=336: 13 classes; orbits under collineations [13], stabilisers in N(R) [13626]; orbits with dualities: 1
+  x=337: 26 classes; orbits under collineations [13, 13], stabilisers in N(R) [13626, 13626]; orbits with dualities: 1
+  x=338: 13 classes; orbits under collineations [13], stabilisers in N(R) [13626]; orbits with dualities: 1
+  x=392: 13 classes; orbits under collineations [13], stabilisers in N(R) [13626]; orbits with dualities: 1
+  x=393: 26 classes; orbits under collineations [13, 13], stabilisers in N(R) [13626, 13626]; orbits with dualities: 1
+  x=394: 13 classes; orbits under collineations [13], stabilisers in N(R) [13626]; orbits with dualities: 1
+q=29 N0=28: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=29 N0=28: 472 classes; the polarity maps the list to itself and is an involution on it: True
+  x=300: 28 classes; orbits under collineations [28], stabilisers in N(R) [2613]; orbits with dualities: 1
+  x=301: 56 classes; orbits under collineations [28, 28], stabilisers in N(R) [2613, 2613]; orbits with dualities: 1
+  x=302: 28 classes; orbits under collineations [28], stabilisers in N(R) [2613]; orbits with dualities: 1
+  x=420: 60 classes; orbits under collineations [4, 28, 28], stabilisers in N(R) [18291, 2613, 2613]; orbits with dualities: 2
+  x=421: 120 classes; orbits under collineations [4, 4, 28, 28, 28, 28], stabilisers in N(R) [18291, 18291, 2613, 2613, 2613, 2613]; orbits with dualities: 3
+  x=422: 60 classes; orbits under collineations [4, 28, 28], stabilisers in N(R) [18291, 2613, 2613]; orbits with dualities: 2
+  x=540: 28 classes; orbits under collineations [28], stabilisers in N(R) [2613]; orbits with dualities: 1
+  x=541: 56 classes; orbits under collineations [28, 28], stabilisers in N(R) [2613, 2613]; orbits with dualities: 1
+  x=542: 28 classes; orbits under collineations [28], stabilisers in N(R) [2613]; orbits with dualities: 1
+q=32 N0=31: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=32 N0=31: 752 classes; the polarity maps the list to itself and is an involution on it: True
+  x=363: 31 classes; orbits under collineations [31], stabilisers in N(R) [15855]; orbits with dualities: 1
+  x=364: 62 classes; orbits under collineations [31, 31], stabilisers in N(R) [15855, 15855]; orbits with dualities: 1
+  x=365: 31 classes; orbits under collineations [31], stabilisers in N(R) [15855]; orbits with dualities: 1
+  x=495: 62 classes; orbits under collineations [31, 31], stabilisers in N(R) [15855, 15855]; orbits with dualities: 1
+  x=496: 124 classes; orbits under collineations [31, 31, 31, 31], stabilisers in N(R) [15855, 15855, 15855, 15855]; orbits with dualities: 2
+  x=497: 62 classes; orbits under collineations [31, 31], stabilisers in N(R) [15855, 15855]; orbits with dualities: 1
+  x=528: 62 classes; orbits under collineations [31, 31], stabilisers in N(R) [15855, 15855]; orbits with dualities: 1
+  x=529: 124 classes; orbits under collineations [31, 31, 31, 31], stabilisers in N(R) [15855, 15855, 15855, 15855]; orbits with dualities: 2
+  x=530: 62 classes; orbits under collineations [31, 31], stabilisers in N(R) [15855, 15855]; orbits with dualities: 1
+  x=660: 31 classes; orbits under collineations [31], stabilisers in N(R) [15855]; orbits with dualities: 1
+  x=661: 62 classes; orbits under collineations [31, 31], stabilisers in N(R) [15855, 15855]; orbits with dualities: 1
+  x=662: 31 classes; orbits under collineations [31], stabilisers in N(R) [15855]; orbits with dualities: 1
+q=37 N0=36: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=37 N0=36: 24 classes; the polarity maps the list to itself and is an involution on it: True
+  x=684: 4 classes; orbits under collineations [4], stabilisers in N(R) [37989]; orbits with dualities: 1
+  x=685: 8 classes; orbits under collineations [4, 4], stabilisers in N(R) [37989, 37989]; orbits with dualities: 1
+  x=686: 4 classes; orbits under collineations [4], stabilisers in N(R) [37989]; orbits with dualities: 1
+q=41 N0=40: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=41 N0=40: 664 classes; the polarity maps the list to itself and is an involution on it: True
+  x=588: 40 classes; orbits under collineations [40], stabilisers in N(R) [5169]; orbits with dualities: 1
+  x=589: 80 classes; orbits under collineations [40, 40], stabilisers in N(R) [5169, 5169]; orbits with dualities: 1
+  x=590: 40 classes; orbits under collineations [40], stabilisers in N(R) [5169]; orbits with dualities: 1
+  x=840: 84 classes; orbits under collineations [4, 40, 40], stabilisers in N(R) [51690, 5169, 5169]; orbits with dualities: 2
+  x=841: 168 classes; orbits under collineations [4, 4, 40, 40, 40, 40], stabilisers in N(R) [51690, 51690, 5169, 5169, 5169, 5169]; orbits with dualities: 3
+  x=842: 84 classes; orbits under collineations [4, 40, 40], stabilisers in N(R) [51690, 5169, 5169]; orbits with dualities: 2
+  x=1092: 40 classes; orbits under collineations [40], stabilisers in N(R) [5169]; orbits with dualities: 1
+  x=1093: 80 classes; orbits under collineations [40, 40], stabilisers in N(R) [5169, 5169]; orbits with dualities: 1
+  x=1094: 40 classes; orbits under collineations [40], stabilisers in N(R) [5169]; orbits with dualities: 1
+q=47 N0=46: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=47 N0=46: 744 classes; the polarity maps the list to itself and is an involution on it: True
+  x=768: 46 classes; orbits under collineations [46], stabilisers in N(R) [6771]; orbits with dualities: 1
+  x=769: 92 classes; orbits under collineations [46, 46], stabilisers in N(R) [6771, 6771]; orbits with dualities: 1
+  x=770: 46 classes; orbits under collineations [46], stabilisers in N(R) [6771]; orbits with dualities: 1
+  x=1056: 46 classes; orbits under collineations [46], stabilisers in N(R) [6771]; orbits with dualities: 1
+  x=1057: 92 classes; orbits under collineations [46, 46], stabilisers in N(R) [6771, 6771]; orbits with dualities: 1
+  x=1058: 46 classes; orbits under collineations [46], stabilisers in N(R) [6771]; orbits with dualities: 1
+  x=1152: 46 classes; orbits under collineations [46], stabilisers in N(R) [6771]; orbits with dualities: 1
+  x=1153: 92 classes; orbits under collineations [46, 46], stabilisers in N(R) [6771, 6771]; orbits with dualities: 1
+  x=1154: 46 classes; orbits under collineations [46], stabilisers in N(R) [6771]; orbits with dualities: 1
+  x=1440: 46 classes; orbits under collineations [46], stabilisers in N(R) [6771]; orbits with dualities: 1
+  x=1441: 92 classes; orbits under collineations [46, 46], stabilisers in N(R) [6771, 6771]; orbits with dualities: 1
+  x=1442: 46 classes; orbits under collineations [46], stabilisers in N(R) [6771]; orbits with dualities: 1
+q=49 N0=48: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=49 N0=48: 24 classes; the polarity maps the list to itself and is an involution on it: True
+  x=1200: 4 classes; orbits under collineations [4], stabilisers in N(R) [176472]; orbits with dualities: 1
+  x=1201: 8 classes; orbits under collineations [4, 4], stabilisers in N(R) [176472, 176472]; orbits with dualities: 1
+  x=1202: 4 classes; orbits under collineations [4], stabilisers in N(R) [176472]; orbits with dualities: 1
+q=53 N0=52: every class is a class inside Omega, or its union with star(P), lines(pi) or both: True
+q=53 N0=52: 856 classes; the polarity maps the list to itself and is an involution on it: True
+  x=972: 52 classes; orbits under collineations [52], stabilisers in N(R) [8589]; orbits with dualities: 1
+  x=973: 104 classes; orbits under collineations [52, 52], stabilisers in N(R) [8589, 8589]; orbits with dualities: 1
+  x=974: 52 classes; orbits under collineations [52], stabilisers in N(R) [8589]; orbits with dualities: 1
+  x=1404: 108 classes; orbits under collineations [4, 52, 52], stabilisers in N(R) [111657, 8589, 8589]; orbits with dualities: 2
+  x=1405: 216 classes; orbits under collineations [4, 4, 52, 52, 52, 52], stabilisers in N(R) [111657, 111657, 8589, 8589, 8589, 8589]; orbits with dualities: 3
+  x=1406: 108 classes; orbits under collineations [4, 52, 52], stabilisers in N(R) [111657, 8589, 8589]; orbits with dualities: 2
+  x=1836: 52 classes; orbits under collineations [52], stabilisers in N(R) [8589]; orbits with dualities: 1
+  x=1837: 104 classes; orbits under collineations [52, 52], stabilisers in N(R) [8589, 8589]; orbits with dualities: 1
+  x=1838: 52 classes; orbits under collineations [52], stabilisers in N(R) [8589]; orbits with dualities: 1
