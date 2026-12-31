@@ -12,7 +12,7 @@ author's manuscript of 23 December 2026; pinned Lean commit `9acfdfc`; gate 26 r
   not shipped here; the zip is in `supplement/`).
 * `LAYER13_BLIND.md`, `layer13/`, `records/PaperNormGeneralBlind.lean` — the blind restatement.
 * `LAYER14.md`, `LAYER15_CLAIMS.md` — restatement audit and claim-by-claim table from the gate.
-* `REVIEW_TRIAGE.md`, `reviews/` — four reviewer families, four concurrent rounds on frozen revisions, prompts,
+* `REVIEW_TRIAGE.md`, `reviews/` — four reviewer families, four concurrent rounds on frozen revisions,
   logs and the disposition of every finding.
 * `lean/` — Lean 4 sources at the pinned commit: `NormCL2/Core.lean` (the supplement's core verbatim),
   `NormCL2/Bridge.lean` (layer-10 bridges), `NormCL2.lean`, `Check.lean`, `lakefile.toml`, `lake-manifest.json`,

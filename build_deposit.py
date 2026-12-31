@@ -1,5 +1,19 @@
 #!/usr/bin/env python3
 import os, shutil, hashlib, zipfile, re
+# The public reviews folder carries referee reports, logs and triage only; reviewer briefs never ship.
+import re as _re
+_BRIEF_RE = _re.compile(r'^(prompt[^/]*\.(txt|sha256)|blind_prompt\.txt|PROMPT7B_OVERLAP\.txt|build_prompt[^/]*\.py|reviews_build_prompt[^/]*\.py|BRIEF\.txt)$')
+def _is_review_brief(fn): return bool(_BRIEF_RE.match(fn))
+def _write_review_note(dst):
+    os.makedirs(dst, exist_ok=True)
+    p = os.path.join(dst, 'README.md')
+    if not os.path.exists(p):
+        open(p, 'w', encoding='utf-8').write(
+            "# Reviews\n\n"
+            "The review of this paper was commissioned: the author provided the paper, and an independent referee review was commissioned for it.\n\n"
+            "The referee reports from the review families are included in this folder, with the dispatch logs and timing records. "
+            "The disposition of every finding is in `REVIEW_TRIAGE.md` at the repository root.\n\n"
+            "The reviewer briefs are not archived in this repository.\n")
 ROOT = '$HOME'
 SRC = os.path.join(ROOT, 'AFM/PaperNormGeneral')
 D = os.path.join(SRC, 'deposit', 'PaperNormGeneral-deposit')
@@ -8,7 +22,7 @@ if os.path.exists(D): shutil.rmtree(D)
 os.makedirs(D)
 FILES = ['PAPER.md', 'GATE.md', 'SCOUT.md', 'STATEMENT_SHEET.md', 'REVIEW_TRIAGE.md', 'VERIFICATION.md',
          'LAYER13_BLIND.md', 'LAYER14.md', 'LAYER15_CLAIMS.md', 'REPRO.md', 'NUMBERS.md', 'PIN.md',
-         'namecheck.py', 'reviews_build_prompt.py', 'build_deposit.py']
+         'namecheck.py', 'build_deposit.py']
 for f in FILES:
     p = os.path.join(SRC, f)
     if os.path.exists(p): shutil.copy2(p, os.path.join(D, f))
@@ -22,12 +36,14 @@ def copytree(src, dst, skip=('.lake', '__pycache__', '.git', 'checks', 'work', '
         t = os.path.join(dst, rel) if rel != '.' else dst
         os.makedirs(t, exist_ok=True)
         for fn in files:
+            if _is_review_brief(fn): continue
             if fn.endswith(skip_ext): continue
             shutil.copy2(os.path.join(root, fn), os.path.join(t, fn))
 
 copytree(os.path.join(SRC, 'lean'), os.path.join(D, 'lean'))
 copytree(os.path.join(SRC, 'scripts'), os.path.join(D, 'scripts'), skip_ext=('__pycache__',))
 copytree(os.path.join(SRC, 'reviews'), os.path.join(D, 'reviews'), skip_ext=('__pycache__',))
+_write_review_note(os.path.join(D, 'reviews'))
 copytree(os.path.join(SRC, 'layer13'), os.path.join(D, 'layer13'), skip_ext=('__pycache__',))
 copytree(os.path.join(SRC, 'records'), os.path.join(D, 'records'), skip_ext=('__pycache__',))
 copytree(os.path.join(SRC, 'scout_raw'), os.path.join(D, 'scout_raw'))
@@ -83,6 +99,7 @@ cd lean && bash gate.sh && bash tests/tamper.sh     # needs Lean 4.25.0 + Mathli
 for root, dirs, files in os.walk(D):
     if 'scout_raw' in root or '/reviews' in root: continue
     for fn in files:
+        if _is_review_brief(fn): continue
         if fn.endswith(('.md','.txt','.log','.jsonl','.json','.sh','.py','.tex')):
             fp = os.path.join(root, fn)
             try: t = open(fp, encoding='utf-8', errors='ignore').read()
